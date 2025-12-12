@@ -22,6 +22,10 @@
 
 #poster > div {
   color: black;
+  padding-left: 25px;
+  align-items: center;
+  display: grid;
+  line-height: 0.9;
 }
 #yellow {
   background-color: rgb(255, 217, 0);
@@ -34,6 +38,7 @@
 #grey {
   background-color: rgb(156, 224, 233);
   grid-area: 2/3/4/4;
+  /*clip-path: polygon(0 0, 0 100%, 100% 100%);*/
 }
 #violet {
   background-color: rgb(230, 0, 255);
