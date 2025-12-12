@@ -1,39 +1,65 @@
+.geom-tipo {
+  font-family: "Geom", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
 #poster-wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
   margin: 0;
+  font-family: "Geom", sans-serif;
 }
 #poster {
+  display: grid;
   width: 400px;
   height: 550px;
-  display: grid;
+  grid-template-columns: 33.33% 33.33% 33.33%;
+  grid-template-rows: repeat(8, 12.5%);
 }
+
 #poster > div {
   color: black;
 }
 #yellow {
   background-color: rgb(255, 217, 0);
+  grid-area: 1/1/2/4;
 }
 #dark-green {
   background-color: rgb(29, 136, 47);
+  grid-area: 2/1/3/3;
 }
 #grey {
   background-color: rgb(156, 224, 233);
+  grid-area: 2/3/4/4;
 }
 #violet {
   background-color: rgb(230, 0, 255);
+  grid-area: 3/1/4/3;
 }
 #blue {
   background-color: rgb(0, 153, 255);
+  grid-area: 4/1/6/2;
 }
 #green {
   background-color: rgb(42, 159, 42);
+  grid-area: 6/1/9/2;
 }
 #pink {
   background-color: rgb(255, 115, 192);
+  grid-area: 7/2/9/3;
 }
 #dark-blue {
   background-color: blue;
+  grid-area: 6/3/9/4;
+}
+#empty-violet {
+  background-color: rgb(230, 0, 255);
+  grid-area: 4/2/6/4;
+}
+#empty-green {
+  background-color: rgb(42, 159, 42);
+  grid-area: 6/2/7/3;
 }
