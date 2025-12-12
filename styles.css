@@ -45,7 +45,18 @@
   background-repeat: no-repeat;
   background-position: center;
   grid-area: 2/3/4/4;
-  /*clip-path: polygon(0 0, 0 100%, 100% 100%);*/
+  position: relative;
+  font-size: 7.5px;
+  line-height: 1.1;
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+}
+
+#grey span {
+  position: absolute;
+  transform: rotate(180deg);
+  bottom: 6px;
+  left: 6px;
 }
 #violet {
   background-color: rgb(230, 0, 255);
